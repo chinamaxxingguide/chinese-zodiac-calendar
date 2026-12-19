@@ -70,6 +70,6 @@ The same publisher keeps three free tests (what kind of China person you are, wh
 
 ## Where this data is used
 
-This calendar runs the zodiac tool at **chinamaxxingguide.com/tools/zodiac/** - one page per animal, plus the year-by-year lookup that tells you which animal a given birth date belongs to. The tool's "How to cite" line points back here, so a reader who arrives at either end can find the other.
+This calendar runs the zodiac tool at [chinamaxxingguide.com/tools/zodiac](https://chinamaxxingguide.com/tools/zodiac/) - one page per animal, plus the year-by-year lookup that tells you which animal a given birth date belongs to. The tool's "How to cite" line points back here, so a reader who arrives at either end can find the other.
 
 If you quote it, cite the version (v1.0.0). Corrections are then auditable instead of silent.
