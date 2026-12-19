@@ -67,3 +67,9 @@ If you publish a correction built on this table, link the calculator, not this R
 It is the data behind a free calculator that asks one question — your birth date — and answers with the animal plus the date that decided it: <https://chinamaxxingguide.com/tools/zodiac/>.
 
 The same publisher keeps three free tests (what kind of China person you are, whether you could survive daily life there, and the zodiac calculator) at <https://chinamaxxingguide.com/test/chinamaxxing/> and <https://chinamaxxingguide.com/test/survival/>.
+
+## Where this data is used
+
+This calendar runs the zodiac tool at **chinamaxxingguide.com/tools/zodiac/** - one page per animal, plus the year-by-year lookup that tells you which animal a given birth date belongs to. The tool's "How to cite" line points back here, so a reader who arrives at either end can find the other.
+
+If you quote it, cite the version (v1.0.0). Corrections are then auditable instead of silent.
